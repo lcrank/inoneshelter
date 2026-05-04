@@ -1,0 +1,43 @@
+{
+  "customer": {
+    "id": "b3807ad2-f396-48aa-b402-3186ba6ca792",
+    "full_name": "John Doe",
+    "role": "customer"
+  },
+  "vendor": {
+    "id": "f03b20e1-54f8-46c7-b0ef-bf503203d885",
+    "business_name": "Pizza Palace"
+  },
+  "product": {
+    "id": "d89c4456-e918-47c1-8848-038290312345",
+    "name": "Margherita Pizza",
+    "price": "12.99"
+  },
+  "recent_orders": [
+    {
+      "id": "16abe44c-2d15-4048-ac83-6b82e770a2ef",
+      "status": "out_for_delivery",
+      "created_at": "2026-01-02T16:27:57.130Z"
+    },
+    {
+      "id": "6b5b8842-9594-4d35-90fb-efdf9a5b21cf",
+      "status": "ready",
+      "created_at": "2026-01-02T16:26:15.195Z"
+    },
+    {
+      "id": "41dcc427-8ec1-4c28-8008-ff17106ae232",
+      "status": "pending",
+      "created_at": "2026-01-02T15:41:50.677Z"
+    },
+    {
+      "id": "7c5ab47a-4029-4717-a36e-e9e7f81e786d",
+      "status": "preparing",
+      "created_at": "2026-01-02T15:36:19.932Z"
+    },
+    {
+      "id": "cb74cbfa-24ad-4300-b61d-d4acb3f8c040",
+      "status": "pending",
+      "created_at": "2026-01-02T12:46:23.361Z"
+    }
+  ]
+}

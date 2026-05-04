@@ -1,0 +1,33 @@
+{
+  "name": "pristonix-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Pristonix Platform",
+  "main": "dist/server.js",
+  "scripts": {
+    "start": "node dist/server.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "db:init": "ts-node src/scripts/init-db.ts",
+    "build": "tsc",
+    "migrate": "node dist/scripts/init-db.js",
+    "seed": "node dist/scripts/seed-full.js",
+    "dev:seed": "ts-node src/scripts/seed-full.ts"
+  },
+  "dependencies": {
+    "@types/pg": "^8.16.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "helmet": "^7.1.0",
+    "iconv-lite": "^0.7.1",
+    "pg": "^8.16.3",
+    "twilio": "^5.11.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}
